@@ -13,7 +13,7 @@ metadata:
     own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -54,7 +54,7 @@ spec:
       title: "Fundamentals & Getting Started"
       description: "Identity protocols and Keycloak's place in the CNCF landscape, the master realm against application realms, the container image, production mode, PostgreSQL and realm import."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS088
           repository: "https://github.com/astrona-io/ATS088"
@@ -65,7 +65,7 @@ spec:
       title: "Realm Administration & Identity Management"
       description: "User lifecycle, composite roles, multi-factor authentication and passkeys, LDAP and Active Directory federation, and the User Storage SPI."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS089
           repository: "https://github.com/astrona-io/ATS089"
@@ -76,7 +76,7 @@ spec:
       title: "Securing Applications & Services"
       description: "The authorization code flow with PKCE, JWT validation, public and confidential clients, CORS and web origins, and token propagation through an API gateway."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS090
           repository: "https://github.com/astrona-io/ATS090"
@@ -87,7 +87,7 @@ spec:
       title: "Fine-Grained Authorization Services"
       description: "Resource servers, scopes, UMA 2.0, policy enforcement points, and policy-based against role-based access control."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS091
           repository: "https://github.com/astrona-io/ATS091"
@@ -98,7 +98,7 @@ spec:
       title: "Keycloak Development & SPI Customization"
       description: "Service provider interfaces, custom authenticators, custom event listeners, and theme customization with FreeMarker."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS092
           repository: "https://github.com/astrona-io/ATS092"
@@ -109,7 +109,7 @@ spec:
       title: "Production Operations, Security & Kubernetes"
       description: "The Keycloak Operator, Infinispan distributed caching, the database, TLS termination at a reverse proxy, rate limiting, and backup and restore."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS093
           repository: "https://github.com/astrona-io/ATS093"
